@@ -9,7 +9,7 @@ Install CoppeliaSim:
  3- Once the platform is installed, launch the simulation scene named "NaviBot_scene.ttt"
  4- Don't start simulation.
 
-NOTE: NEVER CLICK ON "Abort Execution" button. Incase you do, restart the backend server.
+NOTE: NEVER CLICK ON "Abort Execution" button. Incase you do, restart the backend server. /.env files do not exist here, they are required to run the system
 
 # Running System - all of these in the terminal
 
